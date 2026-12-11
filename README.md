@@ -68,6 +68,7 @@ Panduan langkah demi langkah berbahasa Indonesia, dicek terhadap dokumentasi tia
 
 ## Marketplace dan E-commerce
 
+- [SanasiniAI AI Connector](https://github.com/sanasiniai/shopee-tiktok-shop-mcp) - Server MCP remote (hosted) berbayar dengan uji coba 7 hari untuk membaca pesanan, stok, iklan, dan profit toko Shopee dan TikTok Shop milik seller lewat login OAuth resmi; setiap perubahan harga, stok, atau iklan perlu persetujuan seller; tidak berafiliasi dengan Shopee atau TikTok.
 - [shopee-indonesia-mcp](https://github.com/WilliamAxelC/shopee-indonesia-mcp) - Server MCP dan REST buatan komunitas untuk produk, harga, ulasan, dan flash sale di shopee.co.id, tidak berafiliasi dengan Shopee.
 - [tokopedia-mcp](https://github.com/bintangtimurlangit/tokopedia-mcp) - Server MCP tanpa login untuk mencari produk, filter, ulasan, dan toko di Tokopedia, buatan komunitas dan tunduk pada ketentuan layanan Tokopedia.
 
