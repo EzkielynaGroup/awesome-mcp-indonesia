@@ -84,6 +84,7 @@ Panduan langkah demi langkah berbahasa Indonesia, dicek terhadap dokumentasi tia
 - [Ezkielyna Free MCP](https://github.com/EzkielynaGroup/ezkielyna-free-mcp) - Server MCP untuk bertanya dan membandingkan 6 model gratis lewat API Ezkielyna, perlu akun dengan total top up minimal $3.
 - [Ezkielyna Image MCP](https://github.com/EzkielynaGroup/ezkielyna-image-mcp) - Server MCP satu file untuk membuat dan mengedit gambar dari file lokal lewat API Ezkielyna, perlu API key berbayar.
 - [Ezkielyna MCP](https://github.com/EzkielynaGroup/ezkielyna-mcp) - Server MCP untuk meminta pendapat kedua dari model AI lain, membandingkan jawaban, dan pencarian web lewat API Ezkielyna.
+- [wa2agent](https://wa2agent.link/docs/mcp) - Server MCP independen (tanpa afiliasi dengan Meta) untuk membaca pesan baru dari chat WhatsApp pilihan secara real time dengan token akses dan kunci baca terpisah, serta menghapus brankas hanya setelah pengguna mengonfirmasi, gratis.
 
 ## Registri dan Direktori
 
